@@ -1,0 +1,113 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &293857391411848351
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3791872766352244089}
+  - component: {fileID: 6198485713809776707}
+  - component: {fileID: 5353757112478865241}
+  - component: {fileID: 3135304842811819992}
+  - component: {fileID: 2819586703226616855}
+  m_Layer: 0
+  m_Name: Scripts
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3791872766352244089
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 293857391411848351}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6198485713809776707
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 293857391411848351}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 906b16ce9087bf94184ecabf0f119fd3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &5353757112478865241
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 293857391411848351}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 010622403176f8141a7e9409819ad60a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  FinalScore: 0
+  Score: 0
+  NumberOfPlayers: 8
+--- !u!114 &3135304842811819992
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 293857391411848351}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a7614edfb74749a896cdc2a9892f328, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  musicSounds:
+  - name: Drop
+    clip: {fileID: 8300000, guid: 9656cdd93e4f4334d8428b5de3fb0d67, type: 3}
+    volume: 1
+  - name: DropHit
+    clip: {fileID: 8300000, guid: f5beb08c731cbde45a10094d7cbd8495, type: 3}
+    volume: 1
+  - name: Click
+    clip: {fileID: 8300000, guid: 597f05fb7a9afc840bb1da5e02395c49, type: 3}
+    volume: 1
+  - name: bg
+    clip: {fileID: 8300000, guid: d53be4251514c90408c9e0df0e7de941, type: 3}
+    volume: 0.101
+  - name: highScore
+    clip: {fileID: 8300000, guid: ae827c59332fe1344b368a7bc0e62a24, type: 3}
+    volume: 1
+  - name: dialouge
+    clip: {fileID: 8300000, guid: e31922ed5ae5c7f4db4b6063241658d3, type: 3}
+    volume: 0.119
+  - name: Crash
+    clip: {fileID: 8300000, guid: 450094dfc7660da45b77efef11f1e857, type: 3}
+    volume: 0.593
+  - name: Tower
+    clip: {fileID: 8300000, guid: c70382896bb884a4589f896818aafb54, type: 3}
+    volume: 0.593
+--- !u!114 &2819586703226616855
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 293857391411848351}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2c697b8ae7064bf7b810eed33cec4b6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

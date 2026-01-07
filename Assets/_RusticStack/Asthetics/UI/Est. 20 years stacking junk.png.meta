@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: 67a98a672c79f8646890d3f67118aa4b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3048662683737277183
+    second: Est. 20 years stacking junk (1) (1)_0
+  - first:
+      213: -3451941318696397604
+    second: Est. 20 years stacking junk (1) (1)_1
+  - first:
+      213: -4063057920162816210
+    second: Est. 20 years stacking junk (1) (1)_2
+  - first:
+      213: -863309498513998117
+    second: Est. 20 years stacking junk (1) (1)_3
+  - first:
+      213: 6438344996790073560
+    second: Est. 20 years stacking junk (1) (1)_4
+  - first:
+      213: -8516849305353776050
+    second: Est. 20 years stacking junk (1) (1)_5
+  - first:
+      213: 5524252345618188722
+    second: Est. 20 years stacking junk (1) (1)_6
+  - first:
+      213: -2061621790061624933
+    second: Est. 20 years stacking junk (1) (1)_7
+  - first:
+      213: -1248118105958556606
+    second: Est. 20 years stacking junk (1) (1)_8
+  - first:
+      213: -5831149439620204207
+    second: Est. 20 years stacking junk (1) (1)_9
+  - first:
+      213: 5595494291816313958
+    second: Est. 20 years stacking junk (1) (1)_10
+  - first:
+      213: 4357136857139816736
+    second: Est. 20 years stacking junk (1) (1)_11
+  - first:
+      213: 6901966258595800567
+    second: Est. 20 years stacking junk (1) (1)_12
+  - first:
+      213: -9060966933487062076
+    second: Est. 20 years stacking junk (1) (1)_13
+  - first:
+      213: -3281908599694391926
+    second: Est. 20 years stacking junk (1) (1)_14
+  - first:
+      213: -4685771320953596211
+    second: Est. 20 years stacking junk (1) (1)_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Est. 20 years stacking junk (1) (1)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 51
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10db9df0179f0b5d0800000000000000
+      internalID: -3048662683737277183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Est. 20 years stacking junk (1) (1)_1
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 51
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd49b99e8ad3810d0800000000000000
+      internalID: -3451941318696397604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Est. 20 years stacking junk (1) (1)_2
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 52
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f9bde395e1d97c0800000000000000
+      internalID: -4063057920162816210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Est. 20 years stacking junk (1) (1)_3
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 51
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde3ad9c598e404f0800000000000000
+      internalID: -863309498513998117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Est. 20 years stacking junk (1) (1)_4
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 43
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8f51ba9a8995950800000000000000
+      internalID: 6438344996790073560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Est. 20 years stacking junk (1) (1)_5
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 54
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e441bd45ea21ec980800000000000000
+      internalID: -8516849305353776050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Est. 20 years stacking junk (1) (1)_6
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 52
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9c0365d361aac40800000000000000
+      internalID: 5524252345618188722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Est. 20 years stacking junk (1) (1)_7
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 50
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b910c26a7e5a363e0800000000000000
+      internalID: -2061621790061624933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Est. 20 years stacking junk (1) (1)_8
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 52
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c5b98023bcdaee0800000000000000
+      internalID: -1248118105958556606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Est. 20 years stacking junk (1) (1)_9
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 8
+        width: 69
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159383bba78931fa0800000000000000
+      internalID: -5831149439620204207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Est. 20 years stacking junk (1) (1)_10
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 5
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664ff66896037ad40800000000000000
+      internalID: 5595494291816313958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Est. 20 years stacking junk (1) (1)_11
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 11
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029a49fe2e8a77c30800000000000000
+      internalID: 4357136857139816736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Est. 20 years stacking junk (1) (1)_12
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 2
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5a5577eb5b8cf50800000000000000
+      internalID: 6901966258595800567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Est. 20 years stacking junk (1) (1)_13
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 0
+        width: 57
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c371ffb49af04280800000000000000
+      internalID: -9060966933487062076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Est. 20 years stacking junk (1) (1)_14
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 28
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a858ae154815472d0800000000000000
+      internalID: -3281908599694391926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Est. 20 years stacking junk (1) (1)_15
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 5
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc619d35fcbc8feb0800000000000000
+      internalID: -4685771320953596211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Est. 20 years stacking junk (1) (1)_0: -3048662683737277183
+      Est. 20 years stacking junk (1) (1)_1: -3451941318696397604
+      Est. 20 years stacking junk (1) (1)_10: 5595494291816313958
+      Est. 20 years stacking junk (1) (1)_11: 4357136857139816736
+      Est. 20 years stacking junk (1) (1)_12: 6901966258595800567
+      Est. 20 years stacking junk (1) (1)_13: -9060966933487062076
+      Est. 20 years stacking junk (1) (1)_14: -3281908599694391926
+      Est. 20 years stacking junk (1) (1)_15: -4685771320953596211
+      Est. 20 years stacking junk (1) (1)_2: -4063057920162816210
+      Est. 20 years stacking junk (1) (1)_3: -863309498513998117
+      Est. 20 years stacking junk (1) (1)_4: 6438344996790073560
+      Est. 20 years stacking junk (1) (1)_5: -8516849305353776050
+      Est. 20 years stacking junk (1) (1)_6: 5524252345618188722
+      Est. 20 years stacking junk (1) (1)_7: -2061621790061624933
+      Est. 20 years stacking junk (1) (1)_8: -1248118105958556606
+      Est. 20 years stacking junk (1) (1)_9: -5831149439620204207
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

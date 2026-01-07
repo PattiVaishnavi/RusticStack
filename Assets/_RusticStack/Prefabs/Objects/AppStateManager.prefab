@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1640200221686815288
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2475854024668173829}
+  - component: {fileID: 2852671988504157663}
+  m_Layer: 0
+  m_Name: AppStateManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2475854024668173829
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1640200221686815288}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2852671988504157663
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1640200221686815288}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7bfb45549793433f865de49bad13c73, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _dontDestroyOnLoad: 1
+  screensParent: {fileID: 0}
+  overlaysParent: {fileID: 0}
+  screens:
+  - name: 
+    state: 1
+    prefab: {fileID: 4383866597790154016, guid: b72b8c4d6ef8c9948b57f1611e70efe8, type: 3}
+  - name: 
+    state: 2
+    prefab: {fileID: 4383866597790154016, guid: 9c3b868994bc8a9479505e0e2038447a, type: 3}
+  - name: 
+    state: 3
+    prefab: {fileID: 418671455368441764, guid: 6eede8f93109aab4fb35a1e1074ad23b, type: 3}
+  - name: 
+    state: 4
+    prefab: {fileID: 418671455368441764, guid: 24396e2f39320b04d890111433cd3de5, type: 3}
+  - name: 
+    state: 5
+    prefab: {fileID: 376500274225005910, guid: 31dd6d8455576470686e28aebcfc3af5, type: 3}
+  - name: 
+    state: 6
+    prefab: {fileID: 3296091015397063781, guid: 145905b192d81cb449aed6c9acb04e58, type: 3}
+  - name: 
+    state: 7
+    prefab: {fileID: 5567276547885611518, guid: 4b365e6d36d9793498076066381ed55f, type: 3}
+  overlays:
+  - key: Pause
+    prefab: {fileID: 5826489562490485790, guid: 0ef5dd965ef8c7b4a9bbb34675507fd0, type: 3}
+  - key: Settings
+    prefab: {fileID: 5422293253620694958, guid: b68d3532a36666b47aaf08950119ae21, type: 3}
+  - key: ConfirmExit
+    prefab: {fileID: 879539869103218822, guid: a13c55c72ad70b9478faa2921fe56c89, type: 3}
+  - key: NewHighScore
+    prefab: {fileID: 1298028232095660406, guid: 520e89998153e8f478f19fcb7136dd23, type: 3}
+  - key: WheeledWarning
+    prefab: {fileID: 8762258960952016163, guid: d6144cf26bcb41948a68c4a854dabdce, type: 3}
+  - key: FinalScorePopUp
+    prefab: {fileID: 1749246500406066902, guid: 8c6106cf3bb368b4eb304f60ea6d4fea, type: 3}
+  - key: Achievement
+    prefab: {fileID: 4383866597790154016, guid: 4d886e24ea8dbcf47b6150b0bb67a41c, type: 3}
+  - key: LeaderBoard
+    prefab: {fileID: 4383866597790154016, guid: 9a02596bedd5c9f4d810af99b000521c, type: 3}
+  - key: WatchAdPopup
+    prefab: {fileID: 8086615407078303981, guid: 9d73662aec93c4e81b5f156b333c5a1f, type: 3}
+  - key: AlertMessage
+    prefab: {fileID: 1298028232095660406, guid: 83b02c076abcf4a9bad677af68b493ae, type: 3}
